@@ -71,15 +71,15 @@ The full results, with every table, are in [`docs/findings.md`](docs/findings.md
 
     bank-marketing-analysis/
     ├── data/
-    │   └── README.md                         source, citation, how to download
+    │   └── README.md
     ├── docs/
-    │   ├── decision-log.md                   every data decision, with its reasoning and limits
-    │   └── findings.md                       the ten business questions, in plain language
+    │   ├── decision-log.md
+    │   └── findings.md
     ├── notebooks/
-    │   ├── 01_load_raw.ipynb                 load the raw data unchanged
-    │   ├── 02_profile_raw.ipynb              profile the raw data
-    │   ├── 03_build_clean.ipynb              apply the decisions, save the clean data
-    │   ├── 04_profile_clean.ipynb            validate the clean data against the raw data
+    │   ├── 01_load_raw.ipynb
+    │   ├── 02_profile_raw.ipynb
+    │   ├── 03_build_clean.ipynb
+    │   ├── 04_profile_clean.ipynb
     │   └── analysis/
     │       ├── q01_overall_result_and_calling_effort.ipynb
     │       ├── q02_age_and_life_stage.ipynb
@@ -105,10 +105,10 @@ The full results, with every table, are in [`docs/findings.md`](docs/findings.md
 
 Python, pandas, Jupyter (VS Code), Parquet, Git and GitHub.
 
-## Author
+## About me
 
-Michael Onojah. GitHub: [HonourJAH](https://github.com/HonourJAH). LinkedIn: [linkedin.com/in/friday-onojah-9a5698219](https://www.linkedin.com/in/friday-onojah-9a5698219).
+- Michael Onojah, Electrical and Electronics Engineering graduate (Federal University of Technology Akure, 2025), moving into entry-level data analytics.
+- Skills: SQL, Excel, Power BI and Python.
 
-## Citation
-
-Moro, S., Rita, P., & Cortez, P. (2014). Bank Marketing [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306
+- GitHub: [HonourJAH](https://github.com/HonourJAH).
+- LinkedIn: [linkedin.com/in/friday-onojah-9a5698219](https://www.linkedin.com/in/friday-onojah-9a5698219).
