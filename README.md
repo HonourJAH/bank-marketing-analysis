@@ -89,8 +89,7 @@ These are recommendations to test, not proven effects. The data shows associatio
     │       ├── q09_economic_context.ipynb
     │       └── q10_best_and_worst_segments.ipynb
     ├── .gitignore
-    ├── README.md
-    └── requirements.txt
+    └── README.md
 
 ## How to reproduce
 
